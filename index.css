@@ -1,0 +1,144 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-village-bg font-gujarati text-slate-800 antialiased;
+    margin: 0;
+    padding: 0;
+  }
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #f1fdf4;
+}
+::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8;
+}
+
+/* Grass sway animation keyframes */
+@keyframes swayLeft {
+  0% { transform: rotate(0deg); }
+  50% { transform: rotate(-3.5deg) skewX(-2deg); }
+  100% { transform: rotate(2deg) skewX(1deg); }
+}
+
+@keyframes swayRight {
+  0% { transform: rotate(1deg); }
+  50% { transform: rotate(4deg) skewX(2deg); }
+  100% { transform: rotate(-1.5deg) skewX(-1deg); }
+}
+
+.grass-sway-1 {
+  transform-origin: bottom center;
+  animation: swayLeft 4.5s ease-in-out infinite alternate;
+}
+
+.grass-sway-2 {
+  transform-origin: bottom center;
+  animation: swayRight 3.8s ease-in-out infinite alternate;
+}
+
+.grass-sway-3 {
+  transform-origin: bottom center;
+  animation: swayLeft 5.2s ease-in-out infinite alternate;
+}
+
+/* ========================================================================= */
+/* CINEMATIC SPLASH SCREEN: LOGO SPLITTING / DOORS OPENING EFFECT            */
+/* ========================================================================= */
+
+@keyframes doorSplitLeft {
+  0% {
+    transform: translateX(0) scale(1);
+    opacity: 1;
+  }
+  35% {
+    transform: translateX(-15px) scale(1.05);
+  }
+  80% {
+    transform: translateX(-160px) rotateY(-35deg) scale(0.9);
+    opacity: 0.8;
+  }
+  100% {
+    transform: translateX(-280px) rotateY(-55deg) scale(0.7);
+    opacity: 0;
+  }
+}
+
+@keyframes doorSplitRight {
+  0% {
+    transform: translateX(0) scale(1);
+    opacity: 1;
+  }
+  35% {
+    transform: translateX(15px) scale(1.05);
+  }
+  80% {
+    transform: translateX(160px) rotateY(35deg) scale(0.9);
+    opacity: 0.8;
+  }
+  100% {
+    transform: translateX(280px) rotateY(55deg) scale(0.7);
+    opacity: 0;
+  }
+}
+
+@keyframes sunburstReveal {
+  0% {
+    transform: scale(0.3) rotate(0deg);
+    opacity: 0;
+  }
+  40% {
+    transform: scale(1.1) rotate(15deg);
+    opacity: 0.9;
+  }
+  100% {
+    transform: scale(1.4) rotate(45deg);
+    opacity: 1;
+  }
+}
+
+@keyframes titleReveal {
+  0% {
+    transform: translateY(20px) scale(0.9);
+    opacity: 0;
+  }
+  60% {
+    transform: translateY(0) scale(1.03);
+    opacity: 1;
+  }
+  100% {
+    transform: translateY(0) scale(1);
+    opacity: 1;
+  }
+}
+
+.animate-door-left {
+  animation: doorSplitLeft 2.4s cubic-bezier(0.4, 0, 0.2, 1) forwards;
+  transform-origin: left center;
+}
+
+.animate-door-right {
+  animation: doorSplitRight 2.4s cubic-bezier(0.4, 0, 0.2, 1) forwards;
+  transform-origin: right center;
+}
+
+.animate-sunburst {
+  animation: sunburstReveal 2.2s ease-out forwards;
+}
+
+.animate-title-reveal {
+  animation: titleReveal 1.8s ease-out 0.6s forwards;
+  opacity: 0;
+}
