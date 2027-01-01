@@ -1,29 +1,35 @@
 <!doctype html>
 <html lang="gu">
-  <head>
-    <meta charset="UTF-8" />
-    <link rel="icon" type="image/png" href="/gramgo-icon.png" />
-    <link rel="apple-touch-icon" href="/gramgo-icon.png" />
-    <link rel="manifest" href="/manifest.json" />
-    <meta name="theme-color" content="#15803d" />
-    <meta name="apple-mobile-web-app-capable" content="yes" />
-    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Gram Go | ગ્રામ ગો - તમારા દરવાજે, તમારા ગામમાં</title>
-    <!-- Google Fonts: Noto Sans Gujarati -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Gujarati:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
-  </head>
-  <body class="bg-village-bg font-gujarati text-slate-800 antialiased selection:bg-pink-100 selection:text-pink-700 min-h-screen">
-    <div id="root"></div>
-    <script type="module" src="/src/main.jsx"></script>
-    <script>
-      if ('serviceWorker' in navigator) {
-        window.addEventListener('load', () => {
-          navigator.serviceWorker.register('/sw.js').catch(() => {});
-        });
-      }
-    </script>
-  </body>
+
+<head>
+  <meta charset="UTF-8" />
+  <link rel="icon" type="image/png" href="/gramgo-icon.png" />
+  <link rel="apple-touch-icon" href="/gramgo-icon.png" />
+  <link rel="manifest" href="/manifest.json" />
+  <meta name="theme-color" content="#15803d" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gram Go | ગ્રામ ગો - તમારા દરવાજે, તમારા ગામમાં</title>
+  <!-- Google Fonts: Noto Sans Gujarati -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Gujarati:wght@300;400;500;600;700;800&display=swap"
+    rel="stylesheet">
+</head>
+
+<body
+  class="bg-village-bg font-gujarati text-slate-800 antialiased selection:bg-pink-100 selection:text-pink-700 min-h-screen">
+  <div id="root"></div>
+
+  <script type="module" src="./src/main.jsx"></script>
+  <script>
+    if ('serviceWorker' in navigator) {
+      window.addEventListener('load', () => {
+        navigator.serviceWorker.register('/sw.js').catch(() => { });
+      });
+    }
+  </script>
+</body>
+
 </html>

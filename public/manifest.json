@@ -1,0 +1,19 @@
+{
+  "name": "Gram Go | ગ્રામ ગો",
+  "short_name": "Gram Go",
+  "description": "તમારા દરવાજે, તમારા ગામમાં — ગ્રામીણ કરિયાણું, શાકભાજી, દવાઓ, ભોજન અને રોજિંદી વસ્તુઓની ૧૫-મિનિટ ડિલિવરી.",
+  "start_url": "/home",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f4fbf5",
+  "theme_color": "#15803d",
+  "icons": [
+    {
+      "src": "/gramgo-icon.png",
+      "sizes": "360x360",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
